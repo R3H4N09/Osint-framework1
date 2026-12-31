@@ -1,4 +1,4 @@
-# Osint-framework1
+# Osint-Framework-01
 # Rehan
 
 **Computer Science Student · Cybersecurity · Software Development**
